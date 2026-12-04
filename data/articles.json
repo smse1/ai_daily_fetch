@@ -1,5 +1,149 @@
 [
   {
+    "id": "f8e881bae3d2942a5455",
+    "source": "TechCrunch AI",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "published": "2026-12-04T00:35:52+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "f14707e5e55c3f4fc042",
+    "source": "TechCrunch AI",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "published": "2026-12-04T00:14:12+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "b5a73c1bec1c6b55a5e6",
+    "source": "TechCrunch AI",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "published": "2026-12-03T22:22:38+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "742018cf6da019374dec",
+    "source": "TechCrunch AI",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "published": "2026-12-03T19:59:55+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "9f19491aab37864f4e52",
+    "source": "TechCrunch AI",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "published": "2026-12-03T19:52:11+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "a83ac6a05dfef91c1edf",
+    "source": "TechCrunch AI",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "published": "2026-12-03T17:36:34+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "8d4f4916ea628a9319a1",
+    "source": "TechCrunch AI",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "published": "2026-12-03T16:40:08+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "adb9cb29f0759c9de57d",
+    "source": "TechCrunch AI",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "published": "2026-12-03T16:27:49+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "c1e70e67cb67fd072cce",
+    "source": "Hugging Face Blog",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "summary": "",
+    "published": "2026-12-03T15:55:32+00:00",
+    "fetched_at": "2026-12-04T01:53:57+00:00"
+  },
+  {
+    "id": "c4db7afaaa94676aeb22",
+    "source": "TechCrunch AI",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+    "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "published": "2026-12-03T15:48:02+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "9daac92c0945d6543108",
+    "source": "TechCrunch AI",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "published": "2026-12-03T15:17:42+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "2b8ad85472af59bbb84d",
+    "source": "TechCrunch AI",
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "published": "2026-12-03T14:20:33+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "b44cf2c11c1425d19507",
+    "source": "MIT Technology Review AI",
+    "title": "Rethinking governance for AI at scale",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+    "published": "2026-12-03T14:00:00+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "93052189115d6ce86717",
+    "source": "MIT Technology Review AI",
+    "title": "Building for two complementary modes of AI work",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+    "published": "2026-12-03T14:00:00+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
+    "id": "4353f60334774505fb1b",
+    "source": "Hugging Face Blog",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "summary": "",
+    "published": "2026-12-03T05:01:31+00:00",
+    "fetched_at": "2026-12-04T01:53:57+00:00"
+  },
+  {
+    "id": "99c16a55cc4b84b81a21",
+    "source": "TechCrunch AI",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "published": "2026-12-03T02:10:36+00:00",
+    "fetched_at": "2026-12-04T01:53:58+00:00"
+  },
+  {
     "id": "67323b36a5220ef18b19",
     "source": "TechCrunch AI",
     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
@@ -421,6 +565,15 @@
     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
     "published": "2026-11-28T14:00:00+00:00",
     "fetched_at": "2026-11-29T08:31:24+00:00"
+  },
+  {
+    "id": "b15e914eb5c706dc91c2",
+    "source": "Hugging Face Blog",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "summary": "",
+    "published": "2026-11-28T00:00:00+00:00",
+    "fetched_at": "2026-12-04T01:53:57+00:00"
   },
   {
     "id": "55690d5e01f1432b4a92",
@@ -21031,6 +21184,42 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "2f7686b3522224c60657",
+    "source": "Google Research Blog",
+    "title": "December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI · Health & Bioscience · Machine Intelligence",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-04T01:53:57+00:00"
+  },
+  {
+    "id": "7bda7f763e7b10e47db6",
+    "source": "OpenAI News",
+    "title": "How we measure alignment Safety and Alignment Dec 3, 2026",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-04T01:53:56+00:00"
+  },
+  {
+    "id": "91903c17588632f1fd02",
+    "source": "OpenAI News",
+    "title": "Joint statement on transition to post-quantum cryptography Security Dec 2, 2026",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-04T01:53:56+00:00"
+  },
+  {
+    "id": "ec822c05b701e7640353",
+    "source": "Anthropic News",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-04T01:53:56+00:00"
   },
   {
     "id": "a1f2c7998b02c2e88548",
