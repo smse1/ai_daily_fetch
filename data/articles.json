@@ -1,5 +1,32 @@
 [
   {
+    "id": "1a484cfe74bd34eea230",
+    "source": "TechCrunch AI",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "published": "2026-12-05T20:22:40+00:00",
+    "fetched_at": "2026-12-06T08:40:28+00:00"
+  },
+  {
+    "id": "e94e10ec5f85af105f5a",
+    "source": "TechCrunch AI",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "published": "2026-12-05T18:51:03+00:00",
+    "fetched_at": "2026-12-06T08:40:28+00:00"
+  },
+  {
+    "id": "e07bd9cc2842625dd1cb",
+    "source": "TechCrunch AI",
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "published": "2026-12-05T16:45:11+00:00",
+    "fetched_at": "2026-12-06T08:40:28+00:00"
+  },
+  {
     "id": "6fad7a4e495108593412",
     "source": "TechCrunch AI",
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -21256,6 +21283,24 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "e31bd5ba791f2eb296e4",
+    "source": "OpenAI News",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-06T08:40:27+00:00"
+  },
+  {
+    "id": "ba00b149a96e4383778f",
+    "source": "Anthropic News",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-06T08:40:27+00:00"
   },
   {
     "id": "050c29a5d891f8b037aa",
