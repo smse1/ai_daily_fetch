@@ -1,5 +1,176 @@
 [
   {
+    "id": "2690c430886f8ca84b9a",
+    "source": "Hugging Face Blog",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "summary": "",
+    "published": "2026-12-10T15:05:52+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "d95c7c5393ff443cb7b5",
+    "source": "TechCrunch AI",
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+    "published": "2026-12-10T14:58:02+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "029682862a6df4d99714",
+    "source": "TechCrunch AI",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "published": "2026-12-10T13:00:00+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "d38bc11b3410a229ca2f",
+    "source": "Hugging Face Blog",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "summary": "",
+    "published": "2026-12-10T09:18:08+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "7da2ef518a2686add9b7",
+    "source": "TechCrunch AI",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "published": "2026-12-10T02:00:00+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "038825c2294cafa7349b",
+    "source": "TechCrunch AI",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "published": "2026-12-10T00:38:14+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "e179fdd4edf512ea54f5",
+    "source": "Hugging Face Blog",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "summary": "",
+    "published": "2026-12-10T00:00:00+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "9c9c1d14dcdb58e1e9f7",
+    "source": "TechCrunch AI",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "published": "2026-12-09T22:26:39+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "0efd3460ce27e3c7cc0a",
+    "source": "TechCrunch AI",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "published": "2026-12-09T22:19:32+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "2cdd7c5b8f549811dfa5",
+    "source": "TechCrunch AI",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "published": "2026-12-09T21:48:56+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "e526eb7f31104dbcf484",
+    "source": "TechCrunch AI",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "published": "2026-12-09T21:17:22+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "ad24a6ae1f9cbd5249ef",
+    "source": "TechCrunch AI",
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "published": "2026-12-09T20:53:13+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "23ccdb4f05b3b2825cb2",
+    "source": "TechCrunch AI",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "published": "2026-12-09T20:04:30+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "f7f6ebc56123a76fc553",
+    "source": "Hugging Face Blog",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "summary": "",
+    "published": "2026-12-09T19:14:53+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "57f57bbe9461858c2b8f",
+    "source": "TechCrunch AI",
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+    "summary": "Anthropic is also releasing a curated page of public artifacts.",
+    "published": "2026-12-09T19:00:00+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "04e5cb089d9ba7e084c3",
+    "source": "TechCrunch AI",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "published": "2026-12-09T17:50:19+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "d9ee3c8985dcae8efb0d",
+    "source": "Hugging Face Blog",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "summary": "",
+    "published": "2026-12-09T17:04:49+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "06222e9a78cdc60ad540",
+    "source": "MIT Technology Review AI",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+    "published": "2026-12-09T14:54:05+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "a2fb8645554ad1c03902",
+    "source": "MIT Technology Review AI",
+    "title": "Fraud prevention as a catalyst for growth",
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
+    "published": "2026-12-09T14:22:13+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
     "id": "257cba05ffa6c70a5677",
     "source": "TechCrunch AI",
     "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -7,6 +178,15 @@
     "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
     "published": "2026-12-09T12:00:00+00:00",
     "fetched_at": "2026-12-09T12:32:04+00:00"
+  },
+  {
+    "id": "bfdee3571f82e674f19e",
+    "source": "Hugging Face Blog",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "summary": "",
+    "published": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-10T15:12:18+00:00"
   },
   {
     "id": "f5a690bd1d3094211c05",
@@ -21553,6 +21733,51 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "8c828174f5ed4d31069f",
+    "source": "OpenAI News",
+    "title": "Investing in San Francisco Company Dec 10, 2026",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-10T15:12:17+00:00"
+  },
+  {
+    "id": "3b8a51b004bef0ddc83c",
+    "source": "OpenAI News",
+    "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-10T15:12:17+00:00"
+  },
+  {
+    "id": "329f0b232a03bef7f030",
+    "source": "OpenAI News",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-10T15:12:17+00:00"
+  },
+  {
+    "id": "0790de1f7265c8eccb2d",
+    "source": "OpenAI News",
+    "title": "How much water and electricity does AI use? Global Affairs Dec 9, 2026",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-10T15:12:17+00:00"
+  },
+  {
+    "id": "0d6b06e197389cb0e029",
+    "source": "Google DeepMind Blog",
+    "title": "Learn more",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-10T15:12:17+00:00"
   },
   {
     "id": "a90fef31844eeda44dec",
