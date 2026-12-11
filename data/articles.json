@@ -1,5 +1,131 @@
 [
   {
+    "id": "f93d0d4b562f9ceba83f",
+    "source": "TechCrunch AI",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+    "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+    "published": "2026-12-11T16:10:27+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "ea8458e0aaced6d93425",
+    "source": "TechCrunch AI",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+    "published": "2026-12-11T16:05:06+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "35c866b021e6f08aedd5",
+    "source": "TechCrunch AI",
+    "title": "Jensen Huang had another bad day in Congress",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+    "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "published": "2026-12-11T15:59:27+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "6a4092588f2cbecf9db5",
+    "source": "TechCrunch AI",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "published": "2026-12-11T07:41:20+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "03f81cdc1409c207b2e1",
+    "source": "TechCrunch AI",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "published": "2026-12-11T00:55:42+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "22ff9862debb80ad45cf",
+    "source": "Hugging Face Blog",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "summary": "",
+    "published": "2026-12-11T00:00:00+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "b3a34f3b1a0334ceeb69",
+    "source": "Hugging Face Blog",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "summary": "",
+    "published": "2026-12-11T00:00:00+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "bff27379ffeb8500b111",
+    "source": "TechCrunch AI",
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "published": "2026-12-10T21:20:03+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "4130e9757e250e0b0f8b",
+    "source": "TechCrunch AI",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "published": "2026-12-10T21:14:59+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "902e6a80553923e684b5",
+    "source": "Hugging Face Blog",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "summary": "",
+    "published": "2026-12-10T19:15:09+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "54c332afb0ac73bfcda9",
+    "source": "TechCrunch AI",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "published": "2026-12-10T18:49:39+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "4ad5df32b761b2a32fbe",
+    "source": "TechCrunch AI",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "published": "2026-12-10T16:39:55+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "34865cbab9800325e790",
+    "source": "TechCrunch AI",
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "published": "2026-12-10T16:00:00+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "47355f7cc6b445071b70",
+    "source": "TechCrunch AI",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "published": "2026-12-10T15:20:13+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
     "id": "2690c430886f8ca84b9a",
     "source": "Hugging Face Blog",
     "title": "Training the next Olmo with Google Cloud TPUs",
@@ -52,6 +178,24 @@
     "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
     "published": "2026-12-10T00:38:14+00:00",
     "fetched_at": "2026-12-10T15:12:18+00:00"
+  },
+  {
+    "id": "09ce04e4ff5212654875",
+    "source": "Hugging Face Blog",
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "summary": "",
+    "published": "2026-12-10T00:00:00+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
+  },
+  {
+    "id": "d22eabd3867b7a0a99cf",
+    "source": "Hugging Face Blog",
+    "title": "Accelerating Color’s beta development with open models",
+    "url": "https://huggingface.co/blog/color-speech",
+    "summary": "",
+    "published": "2026-12-10T00:00:00+00:00",
+    "fetched_at": "2026-12-11T16:14:12+00:00"
   },
   {
     "id": "e179fdd4edf512ea54f5",
@@ -21733,6 +21877,33 @@
     "summary": "",
     "published": "2026-03-10T00:00:00+00:00",
     "fetched_at": "2026-04-05T08:43:22+00:00"
+  },
+  {
+    "id": "71c821b7bbba80a2cd98",
+    "source": "OpenAI News",
+    "title": "Reconstructing molecular structures with AI Research Dec 10, 2026",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-11T16:14:11+00:00"
+  },
+  {
+    "id": "6914013ceb6bf77da9f0",
+    "source": "Google DeepMind Blog",
+    "title": "Learn more",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-11T16:14:11+00:00"
+  },
+  {
+    "id": "3ab6fb3c72203a3f68c8",
+    "source": "Anthropic News",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "summary": "",
+    "published": "",
+    "fetched_at": "2026-12-11T16:14:11+00:00"
   },
   {
     "id": "8c828174f5ed4d31069f",
